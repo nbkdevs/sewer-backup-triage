@@ -1,0 +1,15 @@
+# Sewer Backup Triage Assistant
+
+> Category 3 black-water safety isolation, salvage vs. discard matrix, and homeowner triage guide.
+
+- Homepage: [water damage restoration Seagoville](https://waterdamageseagoville.com/)
+- Source: https://github.com/nbkdevs/sewer-backup-triage
+- Related: https://github.com/nbkdevs/flood-cleanup-supplies
+
+## Core Rules
+- Treat all sewer backups as Category 3 black water.
+- Isolate electrical circuits from a dry location, stop drain usage, and shut off exposed HVAC.
+- Remove porous materials (carpet, pad, wet drywall); disinfect non-porous surfaces (tile, concrete, metal).
+
+## Disclaimer
+Estimates and triage steps are for general informational and planning guidance only. They are not a substitute for an on-site professional inspection, make no health or medical claims, and do not guarantee insurance coverage.
